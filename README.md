@@ -13,7 +13,7 @@ Computer Science Engineering Student | Java Full Stack Developer | Web Developer
 
 ## 👨‍💻 About Me
 
-- 🎓 Third Year **Computer Science Engineering** student.
+- 🎓 Final Year **Computer Science Engineering** student.
 - 💻 Passionate about **Java Full Stack Development** and modern web technologies.
 - 🚀 Love building responsive, user-friendly web applications.
 - 🌱 Currently learning **Spring Boot, React, PostgreSQL, and Cloud Technologies.**
